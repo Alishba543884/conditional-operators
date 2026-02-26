@@ -1,0 +1,9 @@
+print(34 < 54)
+print(4 < 3)
+print(4 == 4)
+print(2010 > 20)
+print(34 < 54)
+if 50 > 20:
+ print("50 is greater than 20")
+ print("we are now inside the if block")
+ 
